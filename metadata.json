@@ -1,0 +1,6 @@
+{
+  "name": "School Expense Manager",
+  "description": "Comprehensive financial tracker for schools to manage purchases, teacher travel & subsistence, meeting allowances, staff salaries, and contract job wages with PDF and Word report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
